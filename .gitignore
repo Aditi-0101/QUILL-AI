@@ -54,3 +54,51 @@ Desktop.ini
 .idea/
 *.swp
 *.swo
+
+# Python testing and tooling
+.tox/
+.nox/
+.pyre/
+.pyright/
+.pytest_cache/
+*.cover
+coverage.xml
+
+# Python package/build artifacts
+*.egg
+*.egg-info/
+wheels/
+pip-wheel-metadata/
+
+# Local environment and secrets
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Model weights and ML cache
+models/
+.cache/
+huggingface_cache/
+*.bin
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# Temporary audio files
+*.wav
+*.mp3
+*.mp4
+*.webm
+*.ogg
+*.m4a
+
+# Runtime files
+*.pid
+*.seed
+
+# Local environment snapshots
+backend/environment_freeze_snapshot.txt
+backend/whisper_dependencies_snapshot.txt
